@@ -2,8 +2,9 @@
 
 # USB Microscope Web
 
-![Platform](https://img.shields.io/badge/platform-Linux-FCC624?logo=linux&logoColor=black)
-![Browser](https://img.shields.io/badge/browser-Google%20Chrome-4285F4?logo=googlechrome&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-any%20%28web%20browser%29-lightgrey)
+![Browsers](https://img.shields.io/badge/browsers-Chrome%20%7C%20Brave%20%7C%20Edge%20%7C%20Firefox-4285F4)
+![Tested on](https://img.shields.io/badge/tested%20on-Chrome%20%2B%20Brave%20%2F%20Linux-FCC624?logo=linux&logoColor=black)
 ![Language](https://img.shields.io/badge/language-JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -40,13 +41,13 @@ Everything runs locally in the browser, with no installation, no server and no e
 
 ## Requirements
 
-- Linux (developed for Ubuntu) and Google Chrome or Chromium. The browser features used also exist in other browsers, but the app was tested only in Chrome.
+- Any operating system with a modern web browser (Chrome, Brave, Edge or Firefox). Tested in Google Chrome and Brave on Linux; Firefox offers the same features but was not tested, and Safari needs version 18 or newer.
 - A USB microscope of the UVC type (*USB Video Class*, the standard USB camera class recognised by Linux without extra drivers).
 
 ## Quick start
 
 1. Plug in the microscope.
-2. Open `index.html` in Google Chrome (right-click → **Open With → Google Chrome**).
+2. Open `index.html` in the browser (right-click → **Open With** → browser).
 3. Click **Start camera**, allow access, calibrate, measure and export.
 
 The full step-by-step guide is in the built-in help (**Help** button or **F1**).
@@ -71,7 +72,7 @@ Code comments are in Portuguese and English at the main points; function and var
 <summary>Click to expand</summary>
 
 ```text
-Microscopio_USB_Web/
+USB_Microscope_Web/
 ├── index.html              # User interface and SVG icons
 ├── css/
 │   └── estilo.css          # Styles, light and dark themes

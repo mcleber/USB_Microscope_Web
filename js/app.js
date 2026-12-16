@@ -1417,7 +1417,7 @@ function renomearPerfil() {
 
 function exportarPerfis() {
   if (!estado.perfis.length) return avisar(t('msg.semPerfis'));
-  const dados = { aplicativo: 'Microscopio_USB_Web', versao: 1, exportado: new Date().toISOString(), perfis: estado.perfis };
+  const dados = { aplicativo: 'USB_Microscope_Web', versao: 1, exportado: new Date().toISOString(), perfis: estado.perfis };
   baixar(new Blob([JSON.stringify(dados, null, 2)], { type: 'application/json' }), `${t('arquivo.perfis')}${agoraArquivo()}.json`);
   avisar(t('msg.perfisExportados', { n: estado.perfis.length }));
 }

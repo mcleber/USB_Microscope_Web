@@ -25,7 +25,7 @@ const CONTEUDO_AJUDA = {
 
 <h2 id="2-abrir-o-app">2. Abrir o app</h2>
 <ol>
-  <li>No gerenciador de arquivos, clicar com o botão direito em <code>index.html</code> (na pasta do projeto) e escolher <strong>Abrir com → Google Chrome</strong>.</li>
+  <li>No gerenciador de arquivos, clicar com o botão direito em <code>index.html</code> (na pasta do projeto) e escolher <strong>Abrir com</strong> e um navegador moderno (Chrome, Brave, Edge ou Firefox).</li>
   <li>Escolher o idioma nos botões <strong>PT / EN</strong>, no canto superior direito.</li>
 </ol>
 <p>A janela tem o painel <strong>Aquisição</strong> à esquerda (câmera, ajustes e calibração), a imagem no centro com a barra de ferramentas de medida acima dela e o painel <strong>Medição</strong> à direita (exibição, tabela e exportação).</p>
@@ -124,7 +124,8 @@ const CONTEUDO_AJUDA = {
 <p>Em janelas com menos de 1250 pixels de largura, os botões de ferramenta mostram só o ícone (o nome aparece ao parar o mouse sobre o botão). Abaixo de 1000 pixels, os painéis passam para cima e para baixo da imagem.</p>
 
 <h2 id="abrir-o-app">Abrir o app</h2>
-<p>O app é aberto pelo arquivo <code>index.html</code> no Google Chrome: botão direito → <strong>Abrir com → Google Chrome</strong>, ou arrastando o arquivo para uma janela do Chrome. Não há instalação, servidor nem terminal; tudo roda no próprio navegador e nenhuma imagem sai do computador. Os testes foram feitos no Google Chrome.</p>
+<p>O app é aberto pelo arquivo <code>index.html</code> num navegador moderno: botão direito → <strong>Abrir com</strong> e o navegador, ou arrastando o arquivo para uma janela do navegador. Não há instalação, servidor nem terminal; tudo roda no próprio navegador e nenhuma imagem sai do computador.</p>
+<p>Como o app usa apenas recursos padrão dos navegadores, funciona em qualquer sistema operacional (Linux, Windows, macOS). Os testes foram feitos no Google Chrome e no Brave, em Linux. Edge, Opera e Vivaldi usam o mesmo motor do Chrome (Chromium); o Firefox oferece os mesmos recursos, mas não foi testado; no Safari, os ajustes de imagem exigem a versão 18 ou mais nova e o vídeo é gravado em MP4.</p>
 
 <h2 id="câmera-foto-e-vídeo">Câmera, foto e vídeo</h2>
 <p>Seção <strong>Câmera</strong> do painel esquerdo:</p>
@@ -342,7 +343,7 @@ ampliação na tela       = (zoom da vista × pixels físicos por pixel lógico 
 <p>Os atalhos de letra não funcionam enquanto um campo de texto estiver em uso.</p>
 
 <h2 id="armazenamento-local">Armazenamento local</h2>
-<p>Configurações (idioma, tema, unidade, cor, ajustes, diagonal do monitor, câmera e resolução escolhidas, seções abertas ou fechadas) e perfis de calibração ficam no <code>localStorage</code> (armazenamento local do navegador), nas chaves <code>microscopioUsbWeb.config</code> e <code>microscopioUsbWeb.perfis</code>. Esse armazenamento é próprio de cada navegador: perfis criados no Chrome não aparecem em outro navegador. Para levar os perfis, usar <strong>Exportar</strong> e <strong>Importar</strong> em <strong>Calibração → Cópia de segurança dos perfis</strong>.</p>
+<p>Configurações (idioma, tema, unidade, cor, ajustes, diagonal do monitor, câmera e resolução escolhidas, seções abertas ou fechadas) e perfis de calibração ficam no <code>localStorage</code> (armazenamento local do navegador), nas chaves <code>microscopioUsbWeb.config</code> e <code>microscopioUsbWeb.perfis</code>. Esse armazenamento é próprio de cada navegador: perfis criados num navegador não aparecem em outro. Para levar os perfis, usar <strong>Exportar</strong> e <strong>Importar</strong> em <strong>Calibração → Cópia de segurança dos perfis</strong>.</p>
 <p>Medidas e fotos <strong>não</strong> são guardadas entre sessões: devem ser exportadas antes de fechar a aba.</p>
 
 <h2 id="arquitetura">Arquitetura</h2>
@@ -407,6 +408,11 @@ ampliação na tela       = (zoom da vista × pixels físicos por pixel lógico 
 
     historico: `
 <h1 id="histórico-de-versões">Histórico de versões</h1>
+<h2 id="221--2026-12-16">2.2.1 — 2026-12-16</h2>
+<ul>
+  <li>Documentação: o app funciona em qualquer sistema operacional e nos navegadores modernos; testes feitos no Google Chrome e no Brave, em Linux.</li>
+</ul>
+
 <h2 id="220--2026-12-16">2.2.0 — 2026-12-16</h2>
 <ul>
   <li>O app lembra quais seções dos painéis ficaram abertas ou fechadas e as reabre do mesmo jeito.</li>
@@ -483,7 +489,7 @@ ampliação na tela       = (zoom da vista × pixels físicos por pixel lógico 
 
 <h2 id="2-open-the-app">2. Open the app</h2>
 <ol>
-  <li>In the file manager, right-click <code>index.html</code> (in the project folder) and choose <strong>Open With → Google Chrome</strong>.</li>
+  <li>In the file manager, right-click <code>index.html</code> (in the project folder) and choose <strong>Open With</strong> and a modern browser (Chrome, Brave, Edge or Firefox).</li>
   <li>Choose the language with the <strong>PT / EN</strong> buttons in the top-right corner.</li>
 </ol>
 <p>The window has the <strong>Acquisition</strong> panel on the left (camera, adjustments and calibration), the image in the centre with the measurement toolbar above it, and the <strong>Measurement</strong> panel on the right (display, table and export).</p>
@@ -582,7 +588,8 @@ ampliação na tela       = (zoom da vista × pixels físicos por pixel lógico 
 <p>In windows narrower than 1250 pixels, the tool buttons show only their icon (the name appears when hovering over the button). Below 1000 pixels, the panels move above and below the image.</p>
 
 <h2 id="opening-the-app">Opening the app</h2>
-<p>The app is opened from the <code>index.html</code> file in Google Chrome: right-click → <strong>Open With → Google Chrome</strong>, or drag the file into a Chrome window. There is no installation, server or terminal; everything runs in the browser and no image leaves the computer. Tests were made in Google Chrome.</p>
+<p>The app is opened from the <code>index.html</code> file in a modern browser: right-click → <strong>Open With</strong> and the browser, or drag the file into a browser window. There is no installation, server or terminal; everything runs in the browser and no image leaves the computer.</p>
+<p>Since the app only uses standard browser features, it works on any operating system (Linux, Windows, macOS). Tests were made in Google Chrome and Brave, on Linux. Edge, Opera and Vivaldi use the same engine as Chrome (Chromium); Firefox offers the same features but was not tested; in Safari, image adjustments require version 18 or newer and video is recorded as MP4.</p>
 
 <h2 id="camera-photo-and-video">Camera, photo and video</h2>
 <p><strong>Camera</strong> section of the left panel:</p>
@@ -800,7 +807,7 @@ on-screen magnification = (view zoom × physical pixels per logical pixel × mm 
 <p>Letter shortcuts do not work while a text field is in use.</p>
 
 <h2 id="local-storage">Local storage</h2>
-<p>Settings (language, theme, unit, colour, adjustments, monitor diagonal, chosen camera and resolution, open or closed sections) and calibration profiles are kept in <code>localStorage</code> (the browser's local storage), under the keys <code>microscopioUsbWeb.config</code> and <code>microscopioUsbWeb.perfis</code>. This storage belongs to each browser: profiles created in Chrome do not appear in another browser. To move profiles, use <strong>Export</strong> and <strong>Import</strong> under <strong>Calibration → Profile backup</strong>.</p>
+<p>Settings (language, theme, unit, colour, adjustments, monitor diagonal, chosen camera and resolution, open or closed sections) and calibration profiles are kept in <code>localStorage</code> (the browser's local storage), under the keys <code>microscopioUsbWeb.config</code> and <code>microscopioUsbWeb.perfis</code>. This storage belongs to each browser: profiles created in one browser do not appear in another. To move profiles, use <strong>Export</strong> and <strong>Import</strong> under <strong>Calibration → Profile backup</strong>.</p>
 <p>Measurements and photos are <strong>not</strong> kept between sessions: they must be exported before closing the tab.</p>
 
 <h2 id="architecture">Architecture</h2>
@@ -865,6 +872,11 @@ on-screen magnification = (view zoom × physical pixels per logical pixel × mm 
 
     historico: `
 <h1 id="version-history">Version history</h1>
+<h2 id="221--2026-12-16">2.2.1 — 2026-12-16</h2>
+<ul>
+  <li>Documentation: the app works on any operating system and in modern browsers; tests made in Google Chrome and Brave, on Linux.</li>
+</ul>
+
 <h2 id="220--2026-12-16">2.2.0 — 2026-12-16</h2>
 <ul>
   <li>The app remembers which panel sections were left open or closed and reopens them the same way.</li>
