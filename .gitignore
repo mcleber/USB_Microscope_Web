@@ -1,0 +1,20 @@
+# Arquivos gerados pelo uso do app / Files produced by using the app
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.webm
+*.mp4
+*.csv
+perfis_calibracao_*.json
+calibration_profiles_*.json
+!images/*.png
+
+# Sistema e editores / System and editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

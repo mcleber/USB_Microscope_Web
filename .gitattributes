@@ -1,0 +1,14 @@
+# Normaliza finais de linha para LF (padrão Linux) em todos os arquivos de texto.
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.md   text eol=lf
+
+# Arquivos binários
+*.png  binary
+*.jpg  binary
+*.webm binary
+*.mp4  binary
